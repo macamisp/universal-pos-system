@@ -1,0 +1,27 @@
+{
+    "id": "supermarket-grocery",
+    "name": "Supermarket & Grocery Template",
+    "version": "1.0.0",
+    "description": "High-volume POS with expiry tracking, weighing scale integration, and fresh produce management",
+    "author": "ProSystem",
+    "category": "retail",
+    "icon": "cart-icon.svg",
+    "requires": {
+        "core": "^1.0.0"
+    },
+    "hooks": {
+        "onInstall": "onInstall",
+        "onEnable": "onEnable",
+        "afterSale": "checkExpiryAlerts"
+    },
+    "ui": {
+        "dashboardWidgets": [
+            "ExpiryAlertWidget",
+            "FreshProduceSales"
+        ],
+        "posExtensions": [
+            "WeighingScaleConnector",
+            "QuickPickProduce"
+        ]
+    }
+}

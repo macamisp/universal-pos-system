@@ -1,0 +1,27 @@
+{
+    "id": "electronics-shop",
+    "name": "Computer & Electronics Shop Template",
+    "version": "1.0.0",
+    "description": "POS for electronics with serial number tracking, warranty management, and repairs",
+    "author": "ProSystem",
+    "category": "retail",
+    "icon": "laptop-icon.svg",
+    "requires": {
+        "core": "^1.0.0"
+    },
+    "hooks": {
+        "onInstall": "onInstall",
+        "onEnable": "onEnable",
+        "beforeCheckout": "captureSerialNumbers"
+    },
+    "ui": {
+        "dashboardWidgets": [
+            "WarrantyStatusWidget",
+            "RepairJobsWidget"
+        ],
+        "posExtensions": [
+            "SerialNumberScanner",
+            "WarrantyPrinter"
+        ]
+    }
+}

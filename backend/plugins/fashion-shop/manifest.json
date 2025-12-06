@@ -1,0 +1,22 @@
+{
+    "id": "fashion-shop",
+    "name": "Fashion Shop Template",
+    "version": "1.0.0",
+    "description": "POS system optimized for fashion retail with size/color variants",
+    "author": "ProSystem",
+    "category": "retail",
+    "icon": "tshirt-icon.svg",
+    "requires": {
+        "core": "^1.0.0"
+    },
+    "hooks": {
+        "onInstall": "onInstall",
+        "onEnable": "onEnable"
+    },
+    "ui": {
+        "dashboardWidgets": [
+            "FashionSalesWidget",
+            "InventoryBySizeWidget"
+        ]
+    }
+}
